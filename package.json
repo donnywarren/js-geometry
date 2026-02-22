@@ -4,7 +4,7 @@
   "description": "> **NOTE:** You can ignore the `module is not defined` error you see in the console when opening `index.html` in the browser. You should still be able to test your code.",
   "main": "geom.js",
   "dependencies": {
-    "jasmine": "^3.5.0"
+    "jasmine": "^3.6.1"
   },
   "devDependencies": {},
   "scripts": {
